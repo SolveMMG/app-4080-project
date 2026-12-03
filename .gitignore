@@ -1,0 +1,17 @@
+# Dataset (fetched by scripts/download_data.py)
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/*.pdf
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
