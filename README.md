@@ -64,7 +64,7 @@ About 85% of students pass, so always predicting "pass" already gives 85% accura
 | MLP | 2.945 | 2.732 | 3.772 | -0.145 |
 | Baseline | 3.145 | 2.551 | 3.526 | -0.001 |
 
-**Best model: random forest.** It explains only about 16% of the variation in grades (R²), so background and lifestyle say little about the exact grade. About half of its squared error comes from 5 test students whose final grade was 0. The MLP did worse than predicting the average grade.
+**Best model: random forest.** It explains only about 16% of the variation in grades (R²), so background and lifestyle say little about the exact grade. About half of its squared error comes from 5 test students whose final grade was 0. On the test set, the MLP did worse than predicting the average grade.
 
 ## What happens when G1 and G2 are included
 
@@ -93,7 +93,7 @@ With SVN, committing needs a connection to the server, and the server is a singl
 
 ### How this project uses Git
 
-- **Branches:** each member works on a personal or feature branch, such as `Michael`. Nobody commits directly to `main`.
+- **Branches:** each member works on a personal or feature branch, such as `Michael`. After the initial commit, nobody commits directly to `main`.
 - **Pull requests:** work reaches `main` through a pull request that another member reviews.
 - **Commits:** commits are small and use the conventional-commit style (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
 - **nbstripout:** notebooks store their outputs in the file, which causes merge conflicts. nbstripout removes outputs when a notebook is staged, so Git only tracks the code and text. The outputs stay in your local copy.
