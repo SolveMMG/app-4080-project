@@ -10,7 +10,6 @@ This project compares classical machine learning models with neural networks on 
 The full analysis is in [notebooks/report.ipynb](notebooks/report.ipynb). Notebook outputs are not stored in Git, so run it to see the plots. The main plots are also in [figures/](figures/).
 
 ## Install and run
-
 You need Python 3.12 or newer.
 
 ```bash
@@ -67,7 +66,6 @@ About 85% of students pass, so always predicting "pass" already gives 85% accura
 **Best model: random forest.** It explains only about 16% of the variation in grades (R²), so background and lifestyle say little about the exact grade. About half of its squared error comes from 5 test students whose final grade was 0. On the test set, the MLP did worse than predicting the average grade.
 
 ## What happens when G1 and G2 are included
-
 G1 and G2 are the grades from the first and second periods of the same course. They are strongly correlated with G3 (0.83 and 0.92), so they leak most of the answer. We ran both tasks again with them included:
 
 | Task | Best model without G1 and G2 | Best model with G1 and G2 |
@@ -82,7 +80,6 @@ Every model improves, but mostly because it repeats earlier grades, not because 
 ## Version control
 
 ### Types of version control system
-
 | Type | Where the history is kept | Examples |
 |---|---|---|
 | Local | On one computer | RCS |
@@ -92,7 +89,6 @@ Every model improves, but mostly because it repeats earlier grades, not because 
 With SVN, committing needs a connection to the server, and the server is a single point of failure. With Git, you can commit, branch and view history offline, then share your work by pushing. Any clone can be used to restore the repository.
 
 ### How this project uses Git
-
 - **Branches:** each member works on a personal or feature branch, such as `Michael`. After the initial commit, nobody commits directly to `main`.
 - **Pull requests:** work reaches `main` through a pull request that another member reviews.
 - **Commits:** commits are small and use the conventional-commit style (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
@@ -108,7 +104,6 @@ git push -u origin your-branch   # then open a pull request to main on GitHub
 ```
 
 ## Repository structure
-
 ```text
 data/                     dataset (not in Git)
 scripts/download_data.py  downloads the dataset
@@ -125,7 +120,6 @@ figures/                  plots (PNG)
 ```
 
 ## Dataset
-
 Cortez, P. and Silva, A. (2008). Using data mining to predict secondary school student performance. *Proceedings of 5th Annual Future Business Technology Conference*.
 
 Data: [UCI Machine Learning Repository, Student Performance (id 320)](https://doi.org/10.24432/C5TG7T).
